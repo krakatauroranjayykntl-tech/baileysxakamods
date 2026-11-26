@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://files.catbox.moe/9vewhe.jpg" alt="WhatsApp Baileys Edgar" width="100%" />
+<img src="https://files.catbox.moe/9vewhe.jpg" alt="WhatsApp Baileys XakaMods" width="100%" />
 
 <br/>
 <br/>
@@ -28,7 +28,7 @@ Built on WebSocket for speed, stability, and full multi-device support.
 
 ## What is Baileys Edgar?
 
-**WhatsApp Baileys Edgar** (`@anjaiedgar/Lbail`) is a powerful, open-source WhatsApp Web library built on top of the Baileys protocol stack — extended with features not found in any other public fork. Connects directly to WhatsApp's multi-device WebSocket protocol. No Selenium, no Puppeteer, no browser overhead.
+**WhatsApp Baileys Edgar** (`@baileys/Lbail`) is a powerful, open-source WhatsApp Web library built on top of the Baileys protocol stack — extended with features not found in any other public fork. Connects directly to WhatsApp's multi-device WebSocket protocol. No Selenium, no Puppeteer, no browser overhead.
 
 > **Node.js ≥ 20 required.**
 
@@ -340,7 +340,7 @@ sock.ev.on('connection.update', ({ connection, lastDisconnect }) => {
 Anti-ban pacing calculator — wire into your send path before each `sendMessage`:
 
 ```javascript
-import { RateLimiter } from '@anjaiedgar/Lbail'
+import { RateLimiter } from '@baileys/baileysxakamods'
 
 const limiter = new RateLimiter({
     maxPerMinute: 8,
@@ -466,8 +466,8 @@ await sock.updateMediaMessage(message)
 
 <div align="center">
 
-**Telegram Owner:** [@chicaatractiva](https://t.me/chicaatractiva)  
-**Official Channel:** [t.me/edgar_information](https://t.me/edgar_information)
+**Telegram Owner:** [@flavourxaka](https://t.me/ccowobingung)  
+**Official Channel:** [t.me/edgar_information](https://t.me/XakaMods)
 
 </div>
 
